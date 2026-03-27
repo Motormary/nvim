@@ -8,3 +8,11 @@ local map = vim.keymap.set
 map("n", "<leader>fm", function()
   require("telescope").extensions.media_files.media_files()
 end, { desc = "Find Media Files" })
+
+-- OSCYank
+vim.keymap.set("n", "<leader>y", "<Plug>OSCYankOperator", { desc = "OSCYyank" })
+vim.keymap.set("n", "<leader>yc", "<leader>c_", { remap = true, desc = "OSCYank" })
+vim.keymap.set("v", "<leader>y", "<Plug>OSCYankVisual", { desc = "OSCYank" })
+vim.keymap.set("n", "<leader>fT", function()
+  Snacks.terminal(nil, { cwd = "/app/", auto_insert = true, remap = true })
+end, { desc = "Terminal (cwd)" })
